@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.34.2
+- **Cinema 1.34.2.** Fixes installing updates from inside the app on Android 13: after downloading a new version, the app refused it as "not signed with the Cinema key" because Android 13 doesn't report the APK's signature to `getPackageArchiveInfo` unless the old `GET_SIGNATURES` flag is asked for too (Google issue 243324820). The signature check now asks for both and falls back to the old signatures field.
+- Everything from 1.34.1 and 1.34.0 is included: the Romanian app language now really translates the menus, settings, buttons and messages (plus more labels), Romanian subtitles, subtitles saved with downloads, 1–20 or Unlimited downloads at once, own update channel and relay, no anime servers, the Cinema name.
+- After updating to this version, the next release can be installed from Settings → App updates (Check now → Download & install, or automatically on Wi‑Fi when "Download updates automatically on Wi‑Fi" is on, then one tap on Install).
+
 ## 1.34.1
 - **Cinema 1.34.1.** Fixes the Romanian app language: choosing Settings → General → Language → Română now translates the menus, settings, buttons and messages for real. (In 1.34.0 only a few words changed.) Everything else from 1.34.0 is included.
 - **More Romanian labels.** Groups, Details, Remove, Share, Sort, Sound, Speed, More, Install, Password, Today / Tomorrow / Yesterday, Try again, In library and others; text built around "·" (like "★ 7.5 · 2026 · Movie" or "Wi‑Fi only · smart downloads off") is translated part by part.
