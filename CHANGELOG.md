@@ -1,7 +1,11 @@
 # Changelog
 
 ## 1.34.0
-- **Family build 1.34.0.** Rebuilt and signed with the family release key; all changes from upstream 1.34.0 are included.
+- **Cinema 1.34.0 (family build).** Rebuilt and signed with the family release key; all changes from upstream 1.34.0 are included. The app is now called **Cinema** (launcher name, in-app text, notifications, release files); the package id and update channel stay the same, so it updates over the installed app.
+- **Romanian app language.** Settings → General → Language: System, English or Română. Menus, buttons, messages and notifications are translated.
+- **Romanian subtitles.** Romanian is in the subtitle language list (and is picked automatically on Romanian phones in the welcome setup).
+- **Subtitles saved with downloads.** Settings → Subtitles → "Save with downloads" picks extra languages besides the default one. Every download saves up to 2 subtitles per chosen language; a finished download's ⋮ menu has "Download subtitles" to fetch them again.
+- **Downloads at once: 1–20 or Unlimited.** Settings → Downloads and the Downloads menu offer 1–20 at a time plus Unlimited.
 - **Own update channel.** Update checks, release links and "What's new" use `v-b7/stremio-android-releases` instead of the upstream repository.
 - **Own relay.** Groups, watch parties, phone→TV pairing and the Upcoming tab use the family's own Cloudflare Worker (`stremio-android-relay`) instead of the author's relay. The relay address can still be changed per device in Groups → "Set relay address".
 - **No anime servers.** The Anime tab, the Anime Kitsu install prompt, the recommended Anime Kitsu addon, the weekly Fribb anime-lists download and the AniSkip/Kitsu skip-intro lookups are removed. Locally learned intro skips still work.
