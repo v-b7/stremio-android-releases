@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.34.9
+- **Descoperă tab: search with IMDb's own filters.** A new tab (4th in the bottom bar) searches IMDb's advanced title search: kind (movie, series, mini-series, TV movie, short, video), release-date range, IMDb rating and number of votes (minimum to maximum), genres, runtime and the order (most voted, IMDb rating, popularity, newest, oldest, runtime, A–Z). The line under the title shows the filters in use; "Filtre" opens them. Results are IMDb's own, as posters with IMDb rating and year and the same library / download / watch marks as everywhere else; tap one to open its page. The next 50 results load by themselves as you scroll.
+- **Filters are kept.** The Descoperă tab remembers the filters between launches and runs the last search again when opened.
+- **When IMDb doesn't answer,** the tab offers Retry or "Open on IMDb" in the browser.
+
 ## 1.34.8
 - **Library mark on posters; "In library" button filled.** In the browse lists (Home rows, "See all" catalogs, search results) a poster shows an accent bookmark badge when the title is already in the library. The library button on a title's page, in the Home hero and on the top search result is filled with the accent while the title is in the library; when it isn't, it stays outlined as before.
 - **Download marks on posters.** A title that is downloading gets a download badge with a progress ring around it that fills up as it goes; paused and failed downloads keep the mark with the ring where it stopped. Downloaded titles keep their "Downloaded" badge.
