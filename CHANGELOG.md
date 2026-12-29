@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.34.8
+- **Library mark on posters; "In library" button filled.** In the browse lists (Home rows, "See all" catalogs, search results) a poster shows an accent bookmark badge when the title is already in the library. The library button on a title's page, in the Home hero and on the top search result is filled with the accent while the title is in the library; when it isn't, it stays outlined as before.
+- **Download marks on posters.** A title that is downloading gets a download badge with a progress ring around it that fills up as it goes; paused and failed downloads keep the mark with the ring where it stopped. Downloaded titles keep their "Downloaded" badge.
+- **Watch progress line on posters.** Like the Continue watching row, posters in the browse lists show a thin progress line at the bottom for films and series you are in the middle of: how much of the film you watched, or, for a series, of the episode you are at.
+
 ## 1.34.7
 - **Stream list sorted by seeders.** Streams now show with the most seeders first; equal seeders go to the better resolution, and streams with no seeder count (direct/debrid links) come after the counted ones. "Last played" and the quality setting's "Best pick" (★) still stay at the top.
 - **Tabs: Downloads second, Groups hidden.** The bottom bar is now Home, Downloads, Library, Settings; the Groups tab is hidden on the phone.
