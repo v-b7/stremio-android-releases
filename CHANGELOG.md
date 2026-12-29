@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.35.0
+- **Release calendar.** Home → În curând has a new "Calendarul lansărilor" card that opens the release calendar: new series and new seasons, as a month grid from pogdesign's TV calendar. Every day shows how many premieres it has and a dot for each kind (yellow = new series, green = season premiere); today's number is in the accent colour, and the day tapped has a border. Below the grid are the premieres of the tapped day, with the kind, the episode code (S03E01) and a bookmark when the series is in your library.
+- **Only what starts.** The calendar lists only new series and new seasons of existing series — the ordinary episodes airing each day are left out.
+- **Across months, also offline.** ‹ and › change the month; "Astăzi" comes back to today. Months read once are kept on the phone, so they open at once and still show without internet; when pogdesign can't be reached, the calendar offers Retry. Tap a premiere to open the series' page in Cinema.
+
 ## 1.34.9
 - **Descoperă tab: search with IMDb's own filters.** A new tab (4th in the bottom bar) searches IMDb's advanced title search: kind (movie, series, mini-series, TV movie, short, video), release-date range, IMDb rating and number of votes (minimum to maximum), genres, runtime and the order (most voted, IMDb rating, popularity, newest, oldest, runtime, A–Z). The line under the title shows the filters in use; "Filtre" opens them. Results are IMDb's own, as posters with IMDb rating and year and the same library / download / watch marks as everywhere else; tap one to open its page. The next 50 results load by themselves as you scroll.
 - **Filters are kept.** The Descoperă tab remembers the filters between launches and runs the last search again when opened.
