@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.34.5
+- **"What's new" popup simplified.** After an update the popup has a single "OK" button; the "Support Cinema" button is gone.
+- **Fewer choices in Settings.** Sound offers only Original, English and Romanian. Subtitles offers Off by default, English and Romanian (the same two for "Save with downloads"). Downloads at once offers 1, 2, 3, 4, 5, 10, 15, 20 and Unlimited.
+- **About cleaned up.** No developer name, email or GitHub source link, and no "Support Cinema" section: only the version, problem reports and licences remain.
+
 ## 1.34.4
 - **Home tab starts at "Toate" (All).** The chosen Home tab (Toate / Filme / Seriale / În curând) is no longer saved: every time Cinema is opened again (launcher icon, recent apps, or coming back from another app) Home is back on Toate. It stays while you move around inside the app (other tabs, a title page, the player).
 - **Downloads: red delete buttons.** The delete icon on each download, the delete button for picked ones, the confirm "Delete" and the other delete-download buttons (Storage card, "Delete download" on a title, Settings → Downloads) are red now.
