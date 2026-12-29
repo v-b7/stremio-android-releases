@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.34.4
+- **Home tab starts at "Toate" (All).** The chosen Home tab (Toate / Filme / Seriale / În curând) is no longer saved: every time Cinema is opened again (launcher icon, recent apps, or coming back from another app) Home is back on Toate. It stays while you move around inside the app (other tabs, a title page, the player).
+- **Downloads: red delete buttons.** The delete icon on each download, the delete button for picked ones, the confirm "Delete" and the other delete-download buttons (Storage card, "Delete download" on a title, Settings → Downloads) are red now.
+- **Downloads: pick several with a long press.** Long-press a title card at the top of Downloads, or a download inside a title, to start picking (a tick shows on each). Only then does the red delete button show in the header, next to All / None; it deletes the picked downloads after you confirm. Back or ✕ stops picking. The old always-visible "delete all" icon in a title's header is gone (long-press → All → delete does that now).
+
 ## 1.34.3
 - **Cinema 1.34.3.** Same app as 1.34.2, rebuilt with a higher version number so the fixed in-app updater can update 1.34.2 → 1.34.3 (verified on a Pixel 4 running Android 13: download on Wi‑Fi, signature check, Install, restart).
 - **In-app updates fixed (1.34.2).** On Android 13 a downloaded update was refused as "not signed with the Cinema key"; the signature check now works. On 1.34.2 and later: Settings → App updates → Check now → "Download & install", or with "Download updates automatically on Wi‑Fi" on, the APK downloads by itself and you only tap Install in the Android dialog.
