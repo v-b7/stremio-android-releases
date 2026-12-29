@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.34.7
+- **Stream list sorted by seeders.** Streams now show with the most seeders first; equal seeders go to the better resolution, and streams with no seeder count (direct/debrid links) come after the counted ones. "Last played" and the quality setting's "Best pick" (★) still stay at the top.
+- **Tabs: Downloads second, Groups hidden.** The bottom bar is now Home, Downloads, Library, Settings; the Groups tab is hidden on the phone.
+
 ## 1.34.6
 - **About: "Problem reports" removed.** The About page now shows only the version and the licences.
 
