@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.34.6
+- **About: "Problem reports" removed.** The About page now shows only the version and the licences.
+
 ## 1.34.5
 - **"What's new" popup simplified.** After an update the popup has a single "OK" button; the "Support Cinema" button is gone.
 - **Fewer choices in Settings.** Sound offers only Original, English and Romanian. Subtitles offers Off by default, English and Romanian (the same two for "Save with downloads"). Downloads at once offers 1, 2, 3, 4, 5, 10, 15, 20 and Unlimited.
