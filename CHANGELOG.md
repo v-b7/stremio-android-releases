@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.35.1
+- **Calendar in Descoperă.** The release calendar has moved out of Home into the Descoperă tab, which now has two tabs at the top: "IMDb" and "Series calendar". The "Calendarul lansărilor" card is gone from Home → În curând.
+- **Each tab keeps its place.** Scrolling IMDb, switching to the calendar and coming back leaves the results where they were, and the calendar keeps its month and the day you tapped. Switching tabs no longer shifts the layout.
+- **Filters stay on IMDb.** The Filtre button is shown on the IMDb tab only, and a search started from the filters opens at the top of the new results.
+
 ## 1.35.0
 - **Release calendar.** Home → În curând has a new "Calendarul lansărilor" card that opens the release calendar: new series and new seasons, as a month grid from pogdesign's TV calendar. Every day shows how many premieres it has and a dot for each kind (yellow = new series, green = season premiere); today's number is in the accent colour, and the day tapped has a border. Below the grid are the premieres of the tapped day, with the kind, the episode code (S03E01) and a bookmark when the series is in your library.
 - **Only what starts.** The calendar lists only new series and new seasons of existing series — the ordinary episodes airing each day are left out.
