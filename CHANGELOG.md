@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.35.2
+- **Calendar seriale: poster cards.** In Descoperă → Calendar seriale, the day's premieres are now a horizontal row of poster cards: the series poster, a "Serial nou" or "Premieră sezon" pill, the episode code and a bookmark when the series is in your library. Tap a card to open the series in Cinema; cards whose series the addons don't know show a TV placeholder, and cards still looking up show a shimmer.
+- **Calendar lookups fixed.** A series is no longer remembered as missing when the addons simply didn't answer: it is looked up again later and as soon as the internet comes back. Tapping several cards while one is still looking up works, leaving the tab during a lookup no longer shows "not found", and each day keeps its row scroll when you come back.
+- **Downloads resume safely.** Resuming a direct-link download checks that the file online is still the same and starts over if it changed. A split download moved to a memory card copies only the part already downloaded, and a move interrupted by the app closing is picked up the next time.
+- **Pause stays paused.** A Pause tapped while a download was waiting or starting is no longer undone by the scheduler. A download being watched can't be paused, and torrents run at most four at a time whatever "Downloads at once" says (direct links keep the full limit).
+- **Addons that stop answering.** Search results and stream lists keep the answers already saved on the phone when an addon hangs, instead of losing them when the addon's time runs out.
+- **Styled subtitles fall back to plain text.** If the styled subtitle renderer fails, the subtitle is shown in the normal subtitle style instead of disappearing.
+- **Romanian text completed.** Download lines, download notices, settings search labels and download notifications are now translated in Romanian.
+- **"Subtitles own look".** The setting that keeps a subtitle's own fonts, colours and signs is now called "Subtitles own look" (Romanian: "Subtitrări cu stilul lor propriu") in Settings → Subtitle style, the player's Style panel and TV settings.
+
 ## 1.35.1
 - **Calendar in Descoperă.** The release calendar has moved out of Home into the Descoperă tab, which now has two tabs at the top: "IMDb" and "Series calendar". The "Calendarul lansărilor" card is gone from Home → În curând.
 - **Each tab keeps its place.** Scrolling IMDb, switching to the calendar and coming back leaves the results where they were, and the calendar keeps its month and the day you tapped. Switching tabs no longer shifts the layout.
